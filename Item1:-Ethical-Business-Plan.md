@@ -15,6 +15,9 @@ C1. a) iWear Corp. will create a successful go-to-market strategy for its new we
 b) The iWear smart glasses product will maintain airtight cybersecurity practice to prevent hardware breaches and network exploits against the device’s data
 c) 
 
-C2. a)
+C2. a1) Metrics gathered from Youtube, etc. advertiser page, measured in clickthroughs, from Q1-Q4.
+a2) Amounts of followers on product social media pages from Q1-Q4.
+a3) Amount of sales from Q1-Q4 to target demographics.
+
 b)
 c)

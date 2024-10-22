@@ -104,3 +104,70 @@ children’s private information. A similar scenario may arise if iWear does not
 commit to our promise of privacy security, this is why we will clearly communicate data
 usage with our users and implement drastic security majors, so our users can rest
 assured.
+ Users: The users financial risk is low, this is because they do not have to allocate any
+ funds to our ethical implications. Their privacy risk is high, due to iWear being fully in
+ charge of their private information, and depending on iWear to protect their information.
+ The conflicting interest and the violation of rights risks are low because utilizing our
+ product is completely at will, with the assumption that the user knows our policies
+ regarding these matters.
+ Employees: There is no financial risk, because the employees will be compensated for
+ their work, regardless of potential ethical violations on iWear’s end. The privacy risk is
+ medium because employees must know about ethical practices to prevent violations or
+breaches. The conflicting interest risk is medium because some employees may want to
+ prioritize performance over ethics. There is no violation of rights for employees.
+ Corporate Partners: The financial risk for corporate partners is medium because
+ collaborators may indirectly lose business opportunities by being in association with
+ iWear in the event of private information mishandling. Privacy information is low
+ because the data our collaborators will have access to will be anonymous, keeping our
+ users in mind. The conflicting interest risk is medium because the collaborates may put
+ an emphasis on monetary gain over ethical consideration. Lastly, the violation of rights
+ is low because these collaborations usually have rules that are written on paper that
+ guarantee rights.
+ Government Agencies: There are no financial risks for government agencies. The
+ privacy risks for the government are low because they will be looking over our data for
+ regulation purposes. The conflicting interest and violation of rights risks are low because
+ government agencies are dedicated to maintaining compliance to ethical concerns and
+ protecting the rights of our users, certain hiccups may happen in the process of
+ enforcement, hence the low risk.
+
+**C4.** a) The deployment of AR wearable technology by iWear Corp. raises significant privacy concerns, particularly regarding data collection and user surveillance. To address these issues, several ethical safeguards can be implemented to enhance user privacy and ensure informed consent.
+
+One key safeguard is the implementation of user consent notifications. This would involve creating a dual notification system that alerts users whenever data is being collected. For instance, auditory announcements like "Recording has started" and visual cues, such as a blinking light on the device, would serve to inform users in real-time. To design this system effectively, the involvement of ethical experts in data privacy law, alongside UI/UX designers, is essential. These professionals can ensure that the notifications are clear, accessible, and compliant with relevant regulations. The implementation process would require integrating the notification system into the device’s software and conducting user testing sessions to gather feedback for refinements. The effectiveness of this safeguard can be measured through user surveys assessing their awareness of notifications and a reduction in instances of unintentional data sharing.
+
+Another important safeguard involves establishing minimum data sampling requirements across various demographics to prevent biases in data collection. For example, setting a threshold of at least 1,000 samples from each age bracket would help ensure diverse representation. In this case, data scientists and sociologists should collaborate to determine the appropriate demographic brackets, while customer consultation can provide insights into relevant categories. Implementation would involve developing algorithms that enforce these requirements and creating a monitoring dashboard to track demographic representation. Effectiveness can be gauged by analyzing whether collected data meets established quotas and by conducting periodic reviews to adjust demographic categories based on user feedback.
+
+Lastly, implementing a strategy for diverse participant distribution in user acceptance testing is crucial. This would ensure that user acceptance metrics are not skewed by over-representation of any demographic group. Market researchers can identify target demographics, while usability experts can design a comprehensive testing framework. Recruitment strategies should be employed to create a balanced participant pool, possibly involving outreach through community organizations and various online platforms. The effectiveness of this approach can be measured by assessing the demographic distribution of participants and analyzing acceptance metrics across different groups to identify and address any biases.
+
+In conclusion, these safeguards can help iWear Corp. proactively address the privacy concerns associated with its AR wearable technology. By collaborating with experts in ethics, data privacy, and user experience, the company can ensure that these safeguards are designed and implemented effectively. Measuring their effectiveness through user feedback and data analysis will help maintain trust and transparency, leading to a responsible approach to technology deployment.
+
+b) Fundamentally, the way to avoid the scenario where an ethical breach occurs is to thoroughly address cybersecurity concerns before any product rollout happens. Since this is a product which will receive ongoing software updates, this testing needs to be done continuously in line with these updates in order to ensure with the greatest certainty that no breach will occur. For that reason, it will be necessary to invest a great deal into experienced penetration testers. Penetration testing is the practice of hiring a “red team” of cybersecurity experts who will attempt to break the security of a product internally in a way which causes no harm, in order to identify and fix potential vulnerabilities before the product is rolled out to the market. This is a common practice throughout the industry, to the point that ISECOM, the Institute for Security and Open Methodologies, has a full manual on how to most effectively and ethically carry out pen testing [3]. However, as previously established, security is of even greater importance to iWear than many other technology products because of the greater risks involved in a potential breach. As a result, it is imperative that the pen testers hired are large in number and experienced enough to effectively test every angle. In designing tests that are as effective as possible, the risk of a breach can be minimized. In addition, since the risk is so great, it will be important to heavily stagger software releases so that the pen testing team will always have adequate time to perform security checks before anything is rolled out. This will lead to greater expenses for the company and lead to latency in terms of release schedule, but is worth the avoided risk. In that sense, the outcomes of the safeguard will be measurable in the lack of security breaches that will occur as a result of testing in advance. The identification and repairing of vulnerabilities in the system before rollout will serve as proof that the safeguard is working as intended.
+
+c) There are plenty of ethical issues and privacy concerns when it comes to any
+ company. Here at iWear, we are aware of these issues and are dedicated to protecting
+your privacy via safeguards. To design these ethical safeguards, we must create a team
+ of dedicated experts of privacy laws and data scientists. The privacy law experts will
+ ensure our company is complying with ethical regulations while our data scientists will
+ handle making all processed data maintain anonymity. We will find these individuals
+ from design agencies, privacy organizations, and universities. With these trustworthy
+ and experienced workers in charge of our ethical safeguards, iWear will be ethically
+ sound as a whole. We will implement these safeguards by first making privacy a core
+ value of our company. Putting a strong emphasis on privacy will make workers more
+ motivated to ensure pristine privacy. Another step forward into getting strong ethical
+ safeguards up are to hire the right individuals, who are qualified in their respective
+ fields, which was previously covered. Finally, we will make sure our data management,
+ practices, and promises are made readily accessible and transparent to the user. With
+ these plans to implement our safeguards, iWear will confidently have strong safeguards
+ in place to ensure consumer’s secure privacy. We can measure the effectiveness of
+ these safeguards using a myriad of methods. One useful method of achieving such a
+ result will be through independent review as stated, “To minimize potential conflicts of
+ interest and make sure a study is ethically acceptable before it starts, an independent
+ review panel should review the proposal and ask important questions, including: Are
+ those conducting the trial sufficiently free of bias? Is the study doing all it can to protect
+ research participants? Has the trial been ethically designed and is the risk–benefit ratio
+ favorable? The panel also monitors a study while it is ongoing.” (National Institutes of
+ Health, 2016) With these extensive measures being taken into place, we can have
+ frequent staff meetings with the heads of each department and have these independent
+review panels to find any flaws in any of our operations, improve what can be better,
+ identify what is going right and what is going wrong, and so on. With these safeguards
+ put into place along with this execution plan, iWear gives their consumers' privacy and
+ data protection the highest priority

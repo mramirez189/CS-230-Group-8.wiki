@@ -73,7 +73,7 @@ How can we ensure that our wearable technology enhances user experiences without
 
 **Company Stakeholder**: The financial risk of the company if a go-to-market strategy is implemented is high because it will cost a lot of capital and may or may not succeed in bringing in more income. Privacy risk is low because company data will not be used in advertisements. Conflict of interest is also low because the marketing campaign is in the best interest of the company.
 
-**C4: Ethical Safeguards** //?//
+**C4: Ethical Safeguards** Following the example given in C3, one way to safeguard against false advertising is to ensure proper and consistent communication between advertising agencies, writers, and/or directors and employees or executives of iWear in order to ensure that information being portrayed in the commercials about the product is accurate. When it comes to data security levels being portrayed properly, a similar approach to the previously mentioned could be followed, as well as quality control to make sure that data security levels are up to the company’s projected standards, and employees are trained on handling customer data with care. Regarding censorship of commercials, a review process will need to be put in place in order to ensure that commercials are adhering to federal standards and are otherwise safe for families. As for the potential for failure to disclose stipulations regarding promotions, careful measures will need to be put in place and several employees will need to be recruited to review advertisements so that no conditions for promotions go unmentioned. This will help the company avoid litigation.
 
 **OKR 3: Enhanced Accessibility**
 

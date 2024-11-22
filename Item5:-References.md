@@ -2,3 +2,4 @@
 2. Brandon Bailey. 2023. AP explains: Apple vs. FBI _ what happened? (November 2023). Retrieved October 14, 2024 from https://apnews.com/general-news-c8469b05ac1b4092b7690d36f3409a4a
 3. Peter Herzog et. al. 2010. OSSTMM 3. Retrieved October 14, 2024 from https://www.isecom.org/OSSTMM.3.pdf
 4. Americans with Disabilities Act Title III Regulations ADA.gov. Available at: https://www.ada.gov/law-and-regs/regulations/title-iii-regulations/ (Accessed: 21 November 2024). 
+5. Courtlistener. 1957. Lefkowitz v. Great Minneapolis Surplus Store, Inc. Courtlistener. (December 1957).  Retrieved October 14 2024 from https://www.courtlistener.com/opinion/1289586/lefkowitz-v-great-minneapolis-surplus-store-inc/

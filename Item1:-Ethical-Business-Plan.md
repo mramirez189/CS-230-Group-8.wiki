@@ -9,7 +9,7 @@ How can we ensure that our wearable technology enhances user experiences without
 
 **C. Strategy with Ethical Impacts AND Ethical Safeguards:**
 
-**OKR 1: Cybersecurity**
+**OKR 1: Cybersecurity & Privacy**
 
 **C1: OKR** The iWear smart glasses product will maintain airtight cybersecurity practice to prevent hardware breaches and network exploits against the device’s data. Since the glasses are intended to be worn over a long period of time, there is a large amount of video data that will be streamed between users’ devices. Some of this video will likely be in private settings, like at home, meaning that it is entirely possible that it will contain personal information of the product’s users. This is particularly meaningful with our user base, as since the product is a luxury good, it is likely that it will be disproportionately bought by the wealthy. Therefore, sensitive documents viewed by the lens are likely to contain valuable financial details, the exposure of which would both hurt the consumer and cause legal penalties for the iWear company. Additionally, if used in public, this can potentially contain others’ private information, as well as potentially recording others covertly within their private property without their consent, which is an illegal practice in many places. Since this illegality would render the company of iWear liable, it is therefore in the best interest of the consumer, the public, and the iWear company itself to ensure that the video streaming data from the lens is entirely inaccessible to outside parties, whether the owner of the product or otherwise.
 

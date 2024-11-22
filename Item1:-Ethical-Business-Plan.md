@@ -24,42 +24,17 @@ c) Customer satisfaction survey scores.
 
 **C3.** _**a)**_ If iWear Corp. follows the aforementioned go-to-market strategy successfully, there are many potential ethical concerns that may arise. One of these is the potential for false advertising. If the company or advertising companies misrepresent the technology being sold, this in itself is an ethical concern because customers will not be getting what they paid for. However, if the misrepresentation goes so far as to where, for example, navigation systems are incorrectly displayed on the optics (when customers thought they would be correctly implemented), customers may find themselves on a dangerous road and struck by a car or encounter some other hazard. Another potential misrepresentation could be that customers are mislead through advertising to believe that their data will be securely handled when that isn’t the case in reality. This leads to privacy concerns for consumers. In addition, marketing, when done improperly, can be invasive for consumers- being an unskippable popup or a disruption in their lives. For consumers in mental crisis, this could potentially, though unlikely, cause catastrophe. Another potential for unethical behavior regarding advertising could be that the advertisements aren’t properly vetted, and children are exposed to adult themes. Unethicality could also arise if a first-come-first-serve promotion is offered for the optics and certain stipulations are implemented without being disclosed. Though it sounds specific, one court case that documents an instance of this was Lefkowitz v. Great Minneapolis Surplus Store, Inc. In this case, a man was attempting to purchase clothing items including fur coats and stoles worth 80 to 100 dollars which were being advertised at $1 each on a first-come-first-serve basis. The man arrived to the store before anyone else, however, the defendant refused to sell them, citing an in-house rule that it was for women only. This was not disclosed anywhere, and the court ruled in the plaintiff’s favor. [1] This was unethical because the man clearly followed the terms of the promotion but was not properly accommodated.
 
-Stakeholders
-Financial Risk
-Privacy Risk
-Conflicting Interest Risk
-Consumers
-low
-med
-med
-Investors
-med
-low
-med
-Retailers
-low
-low
-med
-Telecommunication Companies
-low
-low
-med
-Developers
-low
-low
-med
-Educational Institutions
-med
-low
-med
-Telematics Firms
-med
-low
-med
-Company
-high
-low
-low
+| Stakeholders               | Financial Risk | Privacy Risk | Conflicting Interest Risk |
+|----------------------------|----------------|--------------|---------------------------|
+| Consumers                  | low            | med          | med                       |
+| Investors                  | med            | low          | med                       |
+| Retailers                  | low            | low          | med                       |
+| Telecommunication Companies| low            | low          | med                       |
+| Developers                 | low            | low          | med                       |
+| Educational Institutions   | med            | low          | med                       |
+| Telematics Firms           | med            | low          | med                       |
+| Company                    | high           | low          | low                       |
+
 
 
 Data Table Analysis:

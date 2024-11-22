@@ -97,6 +97,16 @@ children’s private information. A similar scenario may arise if iWear does not
 commit to our promise of privacy security, this is why we will clearly communicate data
 usage with our users and implement drastic security majors, so our users can rest
 assured.
+
+*Expected Ethical Impact Risk Table*
+
+| Stakeholder         | Financial Risk | Privacy Risk | nConflicting Interest Risk | Violation of Rights Riskn |
+|---------------------|----------------|--------------|----------------------------|---------------------------|
+| Users               | Low            | High         | Low                        | Low                       |
+| Employees           | None           | Medium       | Medium                     | None                      |
+| Corporate Partners  | Medium         | Low          | Medium                     | Low                       |
+| Government Agencies | None           | Low          | Low                        | Low                       |
+
  Users: The users financial risk is low, this is because they do not have to allocate any
  funds to our ethical implications. Their privacy risk is high, due to iWear being fully in
  charge of their private information, and depending on iWear to protect their information.
